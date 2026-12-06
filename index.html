@@ -181,6 +181,13 @@ section{padding-block:64px;border-top:1px solid var(--line)}
 .cs .stats span{font-size:13px;line-height:1.35;color:var(--muted)}
 .cs ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:15px}
 .cs .k{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--sand)}
+/* client reels */
+.reels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.reel{display:grid;gap:12px;min-width:0;margin:0}
+.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:var(--surface);display:block}
+.reel figcaption{display:grid;gap:2px}
+.reel b{font-family:var(--display);font-size:18px;font-weight:700}
+.reel span{font-size:14px;color:var(--muted)}
 footer{padding-block:28px 40px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media (prefers-reduced-motion:no-preference){.btn{transition:transform .15s}.btn:hover{transform:translateY(-1px)}}
 </style>
@@ -327,6 +334,28 @@ footer{padding-block:28px 40px;font-size:13px;color:var(--muted);display:flex;fl
       <div class="k">What I did</div>
       <ul><li>Set up the social channels and the brand's look and tone on them</li><li>Defined content pillars and a launch content calendar</li><li>Ran a teaser-to-launch rollout to build anticipation</li><li>Produced the reels, posts and stories, then kept the feed consistent</li></ul>
     </article>
+  </div>
+</section>
+
+<section id="reels">
+  <div class="sec-head">
+    <div class="eyebrow">Previous work</div>
+    <h2>Reels I've made for clients</h2>
+    <p>Planned, filmed and edited for brands across property, services and hospitality. Tap to play.</p>
+  </div>
+  <div class="reels">
+    <figure class="reel">
+      <video src="reels/reel-01.mp4" poster="reels/reel-01.jpg" controls playsinline muted loop preload="none" aria-label="A smart-home villa walkthrough for Shifra Smart Solutions"></video>
+      <figcaption><b>Shifra Smart Solutions</b><span>Smart home villa tour</span></figcaption>
+    </figure>
+    <figure class="reel">
+      <video src="reels/reel-02.mp4" poster="reels/reel-02.jpg" controls playsinline muted loop preload="none" aria-label="AtoZ Services crew sanitising a bus interior"></video>
+      <figcaption><b>AtoZ Services</b><span>Bus sanitisation service film</span></figcaption>
+    </figure>
+    <figure class="reel">
+      <video src="reels/reel-03.mp4" poster="reels/reel-03.jpg" controls playsinline muted loop preload="none" aria-label="Stop-motion tic-tac-toe reel for 25hours Hotel Dubai"></video>
+      <figcaption><b>25hours Hotel Dubai</b><span>Stop-motion brand reel</span></figcaption>
+    </figure>
   </div>
 </section>
 
