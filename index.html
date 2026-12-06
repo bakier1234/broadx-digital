@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BroadX Digital</title>
-<meta name="description" content="Reels and social media for Dubai property, hospitality and lifestyle brands. Filmed, edited and posted for you from AED 1,500 a month. No contracts. Free content review.">
+<meta name="description" content="Reels and social media for Dubai property, hospitality and lifestyle brands. Filmed, edited and posted for you from AED 3,500 a month. No contracts. Free content review.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -168,6 +168,19 @@ section{padding-block:64px;border-top:1px solid var(--line)}
 .feed .fallback{display:grid;place-items:center;gap:10px;aspect-ratio:9/14;max-width:100%;padding:20px;text-align:center;text-decoration:none;color:var(--muted);font-family:var(--mono);font-size:13px;background:repeating-linear-gradient(135deg,var(--line) 0 1px,transparent 1px 14px),var(--surface);border-radius:14px}
 .feed .fallback b{font-family:var(--body);color:var(--accent);font-weight:600;font-size:15px}
 .feed-foot{margin-top:28px}
+/* case studies */
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.cs{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.cs .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.cs .top span:first-child{color:var(--accent)}
+.cs h3{font-size:30px;font-weight:800;letter-spacing:-.02em}
+.cs>p{margin:0;color:var(--muted)}
+.cs .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-block:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cs .stats div{display:grid;gap:2px;min-width:0}
+.cs .stats b{font-family:var(--display);font-size:28px;font-weight:700;line-height:1.1;color:var(--accent)}
+.cs .stats span{font-size:13px;line-height:1.35;color:var(--muted)}
+.cs ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:15px}
+.cs .k{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--sand)}
 footer{padding-block:28px 40px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media (prefers-reduced-motion:no-preference){.btn{transition:transform .15s}.btn:hover{transform:translateY(-1px)}}
 </style>
@@ -177,13 +190,13 @@ footer{padding-block:28px 40px;font-size:13px;color:var(--muted);display:flex;fl
 <div class="wrap">
 <nav>
   <div class="logo">BroadX<span>.</span></div>
-  <div class="links"><a href="#packages">Packages</a><a href="#work">Reels</a><a href="#about">About</a><a href="#faq">FAQ</a></div>
+  <div class="links"><a href="#packages">Packages</a><a href="#cases">Case studies</a><a href="#work">Reels</a><a href="#about">About</a><a href="#faq">FAQ</a></div>
 </nav>
 
 <header class="hero">
   <div class="eyebrow">Social media &amp; reels · Dubai</div>
   <h1>Reels that sell, <em>made in Dubai.</em></h1>
-  <p>Reels and social media for property, hospitality and lifestyle brands. Planned, filmed, edited and posted by one senior marketer who answers your WhatsApp. From AED 1,500 a month, no contracts.</p>
+  <p>Reels and social media for property, hospitality and lifestyle brands. Planned, filmed, edited and posted by one senior marketer who answers your WhatsApp. From AED 3,500 a month, no contracts.</p>
   <div class="ctas">
     <a class="btn primary" href="https://wa.me/971563434023?text=Hi%20Yousef%2C%20I%27d%20like%20a%20free%20content%20review.%20My%20Instagram%20is%3A%20" target="_blank" rel="noopener">Get a free content review</a>
     <a class="btn" href="#packages">See packages &amp; prices</a>
@@ -198,7 +211,7 @@ footer{padding-block:28px 40px;font-size:13px;color:var(--muted);display:flex;fl
 
 <div class="clients">
   <div class="eyebrow">Brands I've worked with</div>
-  <span class="c">DAMAC</span><span class="c">Mira Developments</span><span class="c">Bounce</span><span class="c">Solo Gate Real Estate</span>
+  <span class="c">Coca-Cola Arena</span><span class="c">Mira Developments</span><span class="c">Bounce</span><span class="c">Solo Gate Real Estate</span>
 </div>
 
 <section>
@@ -235,25 +248,25 @@ footer{padding-block:28px 40px;font-size:13px;color:var(--muted);display:flex;fl
     <div class="pkg">
       <div class="tag">Starter</div>
       <h3>Presence</h3>
-      <div class="price">AED 1,500 <small>/ month</small></div>
+      <div class="price">AED 3,500 <small>/ month</small></div>
       <p class="for">For cafés, salons, clinics, agents and small brands that want to show up consistently.</p>
-      <ul><li>1 platform (Instagram or TikTok)</li><li>12 posts a month, incl. 2 reels</li><li>Captions in Arabic or English</li><li>Monthly performance summary</li></ul>
-      <div class="meta">About AED 125 per post</div>
-      <a class="btn" href="https://wa.me/971563434023?text=Hi%20Yousef%2C%20I%27m%20interested%20in%20the%20Presence%20package%20%28AED%201%2C500/month%29." target="_blank" rel="noopener">Get started</a>
+      <ul><li>1 platform (Instagram or TikTok)</li><li>12 posts a month, incl. 3 reels</li><li>Captions in Arabic or English</li><li>Monthly performance summary</li></ul>
+      <div class="meta">About AED 290 per post</div>
+      <a class="btn" href="https://wa.me/971563434023?text=Hi%20Yousef%2C%20I%27m%20interested%20in%20the%20Presence%20package%20%28AED%203%2C500/month%29." target="_blank" rel="noopener">Get started</a>
     </div>
     <div class="pkg feat">
       <div class="tag">Best value</div>
       <h3>Growth</h3>
-      <div class="price">AED 3,500 <small>/ month</small></div>
+      <div class="price">AED 5,000 <small>/ month</small></div>
       <p class="for">For brands that want more reach, more DMs and more bookings.</p>
-      <ul><li>2 platforms</li><li>16 posts a month, incl. 6 reels</li><li>Monthly half-day shoot at your location</li><li>Replies to comments &amp; DMs</li><li>Monthly report &amp; strategy call</li></ul>
+      <ul><li>2 platforms</li><li>16 posts a month, incl. 6 reels</li><li>Monthly half-day shoot at your location</li><li>Monthly report &amp; strategy call</li></ul>
       <div class="meta">6 reels for less than one studio-made reel</div>
-      <a class="btn primary" href="https://wa.me/971563434023?text=Hi%20Yousef%2C%20I%27m%20interested%20in%20the%20Growth%20package%20%28AED%203%2C500/month%29." target="_blank" rel="noopener">Get started</a>
+      <a class="btn primary" href="https://wa.me/971563434023?text=Hi%20Yousef%2C%20I%27m%20interested%20in%20the%20Growth%20package%20%28AED%205%2C000/month%29." target="_blank" rel="noopener">Get started</a>
     </div>
     <div class="pkg">
       <div class="tag">Campaign</div>
       <h3>Launch</h3>
-      <div class="price"><small>from</small> AED 5,000 <small>/ project</small></div>
+      <div class="price"><small>from</small> AED 7,000 <small>/ project</small></div>
       <p class="for">For openings, project launches, new collections and events.</p>
       <ul><li>Campaign strategy &amp; timeline</li><li>Launch reels &amp; content set</li><li>Influencer outreach &amp; briefing</li><li>Ad creative for Meta &amp; TikTok</li><li>Results report</li></ul>
       <div class="meta">Quoted after a free call</div>
@@ -280,6 +293,40 @@ footer{padding-block:28px 40px;font-size:13px;color:var(--muted);display:flex;fl
     <div><h3>Influencer collaborations</h3><p>The right creators, clear briefs, and reporting on what they delivered.</p></div>
     <div><h3>Ad creative</h3><p>Reels and copy for Meta and TikTok ads, built to bring in leads.</p></div>
     <div><h3>Personal branding</h3><p>Content for founders, doctors, agents and anyone whose face is the brand.</p></div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="sec-head">
+    <div class="eyebrow">Case studies</div>
+    <h2>Brands I've built from day one</h2>
+    <p>Two launches, start to finish: what the brand needed, what I did, and what it led to.</p>
+  </div>
+  <div class="cases">
+    <article class="cs">
+      <div class="top"><span>Case study 01</span><span>Cairo · Brand launch</span></div>
+      <h3>BOUNCEinc</h3>
+      <p>I helped found the brand in Cairo from scratch, with no audience and no name recognition. Within one year it was one of the most talked-about activity brands in the city.</p>
+      <div class="stats">
+        <div><b>35K</b><span>followers from 0 in 12 months</span></div>
+        <div><b>8%+</b><span>average engagement rate</span></div>
+        <div><b>2×</b><span>sales growth in year one</span></div>
+      </div>
+      <div class="k">What I did</div>
+      <ul><li>Built the brand's social presence from zero followers</li><li>Planned and ran on-ground activations around Cairo</li><li>Created viral short-form content that drove organic reach</li><li>Ran paid ad campaigns to turn attention into visits and sales</li></ul>
+    </article>
+    <article class="cs">
+      <div class="top"><span>Case study 02</span><span>Social media launch</span></div>
+      <h3>MVP Lab</h3>
+      <p>MVP Lab came to us on contract to launch its social media and build awareness for a new brand. I took it from empty accounts to a consistent, recognisable presence with a clear voice.</p>
+      <div class="stats">
+        <div><b>10K</b><span>followers in the first 6 months</span></div>
+        <div><b>500K+</b><span>accounts reached at launch</span></div>
+        <div><b>60+</b><span>reels, posts and stories produced</span></div>
+      </div>
+      <div class="k">What I did</div>
+      <ul><li>Set up the social channels and the brand's look and tone on them</li><li>Defined content pillars and a launch content calendar</li><li>Ran a teaser-to-launch rollout to build anticipation</li><li>Produced the reels, posts and stories, then kept the feed consistent</li></ul>
+    </article>
   </div>
 </section>
 
